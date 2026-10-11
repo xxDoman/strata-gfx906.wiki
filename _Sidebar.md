@@ -1,8 +1,8 @@
 **Strata on gfx906** — running record
 
+* [Home](Home)
 * [Community benchmark — Strata's own suite on 2x gfx906](community-benchmark)
 * [Image history — what is in each tag, and which parts are ours](image-history)
-* [Home](Home)
 * [Measurements — every number we took, and the traps we walked into](measurements)
 * [Where we place in Strata's community results](where-we-stand)
 
