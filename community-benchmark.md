@@ -139,7 +139,7 @@ expert arena is *larger* than RAM, where the resident mode cannot run at all.
 
 ## Run 3 — 0.1.43.1, the same `--mmap-experts` config (2026-10-12)
 
-The released engine is **0.1.43.1** now — a hotfix over 0.1.43, and [what it changes](image-history.md)
+The released engine is **0.1.43.1** now — a hotfix over 0.1.43, and [what it changes](image-history)
 is written up on the image-history page. The config here is the install's own, i.e. **arm B above on the
 next engine**: IQ3_XXS, ctx 131072, KV q4_0, prefill 2048, MTP spec 4, min-p 0.9,
 `--vram-reserve-mib 1024 --vram-reserve-later-mib 1024`, `--layer-split auto`, `--mmap-experts`.
